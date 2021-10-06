@@ -12,7 +12,7 @@
 
 
 
-1. **Introduction**
+# 1. **Introduction**
 
 Incremental Game adalah sebuah game dimana player akan mendapatkan gold dengan cara klik area sebanyak-banyaknya dan mendapat achievement dengan ketentuan gold yang dimiliki.
 
@@ -30,7 +30,7 @@ Pada game ini akan diimplementasikan fitur-fitur, :
 - Achievement saat unlock resource.
 - Save &amp; load, dari local storage dan cloud storage dengan implementasi firebase.
 
-2. **Technical Overview**
+# 2. **Technical Overview**
   2.1 _ **Target System Requirements** _
 
 **Platform/OS** : Android 4.1 API Level 16
@@ -63,7 +63,7 @@ Game ini dibuat dengan menggunakan Unity 2D Game Engine.
 | **Platform :** | PC/Android Mobile |
 | **Programming Language :** | C# |
 
-3. **Technical Feature**
+# 3. **Technical Feature**
   3.1 _ **Auto Collect System** _
 
 _Nantinya, fitur ini akan dibuat dengan auto collect gold yang akan gold bertambah otomatis secara berkala setiap 2 detik._
@@ -86,7 +86,7 @@ Membuat script dengan logika apabila gold mencapai angka tertentu maka resource 
 
 _Solusi yang dipilih dan alasannya_
 
-4. **Technical Design**
+# 4. **Technical Design**
   4.1 _ **Class Diagram** _
 
 ![](https://github.com/azzahri/Tugas-Programming-9/blob/main/class%20diagram.png)
